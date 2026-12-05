@@ -4248,5 +4248,16 @@
     "videoOwnerChannelTitle": "Thanthi One",
     "videoOwnerChannelId": "UCFYqIFxANnSDsnz6qDH01Hw",
     "duration": "PT22M51S"
+  },
+  {
+    "id": "yrX4_-T-B38",
+    "title": "Private video",
+    "description": "This video is private.",
+    "thumbnails": {},
+    "publishedAt": "2026-12-04T11:45:33Z",
+    "channelTitle": "Thanthi One",
+    "playlistId": "PLaobspkv4EuA",
+    "position": 100,
+    "duration": null
   }
 ]
